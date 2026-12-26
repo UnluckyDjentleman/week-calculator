@@ -1,0 +1,1 @@
+export const DAY: number=24*3600*1000
